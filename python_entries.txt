@@ -1,0 +1,3 @@
+Day 1 : Started Learning python
+Day 3 : Built my first python script
+Day 5 : Completed python project
